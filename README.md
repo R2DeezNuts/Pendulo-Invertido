@@ -2,6 +2,8 @@
 
 Sistema de control PID para estabilizar un péndulo invertido con un ESP32. Incluye una interfaz web para ajustar los parámetros, telemetría y rutinas de calibración.
 
+![Robot de dos ruedas del péndulo invertido, con el ESP32 y la placa de control encima de la batería](docs/pendulo-invertido.jpeg)
+
 ## Características
 
 - Control PID a 100 Hz.
