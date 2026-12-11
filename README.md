@@ -65,5 +65,3 @@ La protección desactiva el control cuando el ángulo supera los 30° durante m�
 Coloca el robot en vertical, calibra el sensor y empieza con valores PID conservadores. Activa los motores mientras observas la telemetría y ajusta el setpoint y el offset de forma gradual.
 
 Si entra en modo de protección, revisa la calibración, el sentido de giro, la saturación del control y las vibraciones o el ruido del MPU6050.
-
-![Detalle del péndulo invertido](https://github.com/user-attachments/assets/a7679310-da4c-473d-b857-04c6abeb0e5f)
